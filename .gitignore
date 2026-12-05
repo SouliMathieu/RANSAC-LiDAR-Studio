@@ -1,0 +1,72 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Données
+data/input/*
+!data/input/.gitkeep
+data/output/*
+!data/output/.gitkeep
+
+# Rapports
+rapport/*.pdf
+rapport/*.docx
+rapport/*.doc
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environnement Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Données LiDAR volumineuses
+*.las
+*.laz
+*.pts
+*.xyz
+*.pcd
+*.ply
+
+# Données sources
+data/input/*
+!data/input/.gitkeep
+
+# Sauvegardes et fichiers temporaires
+backup*/
+.backup*/
+*.bak
+*.tmp
+*.zip
+*.log
+
+# Informations confidentielles
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+

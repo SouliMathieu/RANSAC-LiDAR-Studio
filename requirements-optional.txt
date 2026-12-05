@@ -1,0 +1,2 @@
+# Import PLY/PCD et visualisation native Open3D (facultatif).
+open3d>=0.19,<1
